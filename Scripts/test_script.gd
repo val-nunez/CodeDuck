@@ -47,7 +47,7 @@ func _ready() -> void:
 	print("Listen!")
 
 # Print 10 lines, in descending order
-	for num in range(3, 0, -1):
+	for num in range(10, 0, -1):
 		cell += Vector2(0.1, 0.1)
 		print("Count!", num, cell)
 
