@@ -1,3 +1,13 @@
 [gd_scene format=3 uid="uid://c62mc7ekvft2p"]
 
 [node name="WandShop" type="Node2D" unique_id=1505293178]
+
+[node name="Table" type="Sprite2D" parent="." unique_id=895352861]
+
+[node name="Wands" type="Node2D" parent="." unique_id=1381856934]
+
+[node name="OakWand" type="Sprite2D" parent="Wands" unique_id=1153166076]
+
+[node name="WillowWand" type="Sprite2D" parent="Wands" unique_id=1366387798]
+
+[node name="ElderWand" type="Sprite2D" parent="Wands" unique_id=633516683]
