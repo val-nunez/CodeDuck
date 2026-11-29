@@ -1,13 +1,22 @@
 [gd_scene format=3 uid="uid://c62mc7ekvft2p"]
 
+[ext_resource type="Texture2D" uid="uid://l85mus4q5qpx" path="res://Assets/Sprites/Tiles/tile_0072.png" id="1_3k774"]
+[ext_resource type="Texture2D" uid="uid://2co7cy4i2snj" path="res://Assets/Sprites/Tiles/tile_0127.png" id="2_utrmx"]
+[ext_resource type="Texture2D" uid="uid://cyb7tnanfi7r1" path="res://Assets/Sprites/Tiles/tile_0129.png" id="3_xjp3n"]
+[ext_resource type="Texture2D" uid="uid://coc6mivjpwhdn" path="res://Assets/Sprites/Tiles/tile_0130.png" id="4_ghnjs"]
+
 [node name="WandShop" type="Node2D" unique_id=1505293178]
 
 [node name="Table" type="Sprite2D" parent="." unique_id=895352861]
+texture = ExtResource("1_3k774")
 
 [node name="Wands" type="Node2D" parent="." unique_id=1381856934]
 
 [node name="OakWand" type="Sprite2D" parent="Wands" unique_id=1153166076]
+texture = ExtResource("2_utrmx")
 
 [node name="WillowWand" type="Sprite2D" parent="Wands" unique_id=1366387798]
+texture = ExtResource("3_xjp3n")
 
 [node name="ElderWand" type="Sprite2D" parent="Wands" unique_id=633516683]
+texture = ExtResource("4_ghnjs")
