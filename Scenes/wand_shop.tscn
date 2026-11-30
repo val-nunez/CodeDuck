@@ -164,10 +164,6 @@ texture = ExtResource("3_xjp3n")
 position = Vector2(-43, 13)
 texture = ExtResource("4_ghnjs")
 
-[node name="Environment" type="TileMap" parent="." unique_id=727997462]
-tile_set = SubResource("TileSet_8thap")
-format = 2
-
-[node name="TileMap" type="TileMapLayer" parent="Environment" unique_id=199254152]
+[node name="TileMap" type="TileMapLayer" parent="." unique_id=199254152]
 use_parent_material = true
 tile_set = SubResource("TileSet_8thap")

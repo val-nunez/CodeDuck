@@ -49,7 +49,8 @@ func purchase_item(item_cost):
 func _ready() -> void:
 
 # Testing functions w/return
-	var gil_left = purchase_item(50)
+	var gil_left = 100
+	gil_left = purchase_item(20)
 	print(gil_left)
 	
 # Testing for loops
