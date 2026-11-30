@@ -39,9 +39,20 @@ func print_numbers():
 
 var cell := Vector2(0,0)
 
+# Testing function that returns a value
+var player_gil_amount = 100
+
+func purchase_item(item_cost):
+	var gil_change = player_gil_amount - item_cost
+	return gil_change
+
 func _ready() -> void:
+
+# Testing functions w/return
+	var gil_left = purchase_item(50)
+	print(gil_left)
 	
-# Print 3 lines, 3 times
+# Testing for loops
 	for num in range(2):
 		print("Hey!")
 	print("Listen!")
