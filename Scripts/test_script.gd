@@ -1,11 +1,14 @@
 extends Node
 
+# NOTE: Properties can be accessed with dot notation as well as methods!
+
 var health: float = 10
 var max_health: int = 100
 var level: int = 2
 var strength: float = 10
 var party_members = ["Terra", "Celes", "Mog", "Gogo"]
 
+# Print all items in an array
 func adventure_party():
 	for member in party_members:
 		print(member)
