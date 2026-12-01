@@ -4,6 +4,11 @@ var health: float = 10
 var max_health: int = 100
 var level: int = 2
 var strength: float = 10
+var party_members = ["Terra", "Celes", "Mog", "Gogo"]
+
+func adventure_party():
+	for member in party_members:
+		print(member)
 
 func level_up():
 	level += 1
@@ -78,3 +83,5 @@ func _ready() -> void:
 	level_up()
 
 	take_damage(10)
+
+	adventure_party()
