@@ -4,19 +4,22 @@ extends CharacterBody2D
 func _ready() -> void:
 	pass # Replace with function body.
 
-
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
 	if Input.is_action_pressed("move_right"):
 		# 6ofps * 3 = 180 pixels per second
 		# Increase number (3) = faster
-		position.x += 3
+		position.x += 5
+
+		$AnimatedSprite2D.flip_h = false
 		$AnimatedSprite2D.play("walk")
 		print("walking right")
 		
 	elif Input.is_action_pressed("move_left"):
-		position.x -=3
+		position.x -=5
+		$AnimatedSprite2D.flip_h = true
 		$AnimatedSprite2D.play("walk")
 		print("walk left")
 	else:
 		$AnimatedSprite2D.stop()
+	
