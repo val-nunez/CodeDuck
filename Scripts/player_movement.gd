@@ -7,4 +7,10 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
-	pass
+	if Input.is_action_pressed("move_right"):
+		position.x += 3
+		print(position.x)
+		
+	if Input.is_action_pressed("move_left"):
+		position.x -=3
+		print(position.x)
