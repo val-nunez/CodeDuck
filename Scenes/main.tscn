@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://y8v40ifr36ay"]
+
+[node name="Main" type="Node2D" unique_id=2028278968]
+
+[node name="Floor" type="StaticBody2D" parent="." unique_id=2115600639]
