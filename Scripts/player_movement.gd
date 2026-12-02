@@ -8,9 +8,15 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
 	if Input.is_action_pressed("move_right"):
+		# 6ofps * 3 = 180 pixels per second
+		# Increase number (3) = faster
 		position.x += 3
-		print(position.x)
+		$AnimatedSprite2D.play("walk")
+		print("walking right")
 		
-	if Input.is_action_pressed("move_left"):
+	elif Input.is_action_pressed("move_left"):
 		position.x -=3
-		print(position.x)
+		$AnimatedSprite2D.play("walk")
+		print("walk left")
+	else:
+		$AnimatedSprite2D.stop()
