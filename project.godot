@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="CodeDuck"
-run/main_scene="uid://bwui2lx0ea6u"
+run/main_scene="uid://y8v40ifr36ay"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
