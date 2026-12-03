@@ -22,4 +22,5 @@ func _process(_delta: float) -> void:
 		print("walk left")
 	else:
 		$AnimatedSprite2D.stop()
+		$AnimatedSprite2D.frame = 0
 	
