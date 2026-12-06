@@ -59,9 +59,6 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6iyac"]
 size = Vector2(60, 84)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_8thap"]
-size = Vector2(1151, 128)
-
 [node name="Main" type="Node2D" unique_id=2028278968]
 
 [node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1625591131]
@@ -81,10 +78,3 @@ shape = SubResource("RectangleShape2D_6iyac")
 position = Vector2(768, 464)
 scale = Vector2(6, 6)
 texture = ExtResource("11_pdsj5")
-
-[node name="Floor" type="StaticBody2D" parent="." unique_id=2115600639]
-position = Vector2(575, 520)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor" unique_id=984087379]
-position = Vector2(1.5, 56)
-shape = SubResource("RectangleShape2D_8thap")
